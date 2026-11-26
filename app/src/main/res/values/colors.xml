@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tipo_neutro">#CACACA</color>
+    <color name="tipo_fogo">#F20000</color>
+    <color name="tipo_agua">#0028E2</color>
+    <color name="tipo_planta">#4CAF50</color>
+    <color name="tipo_eletrico">#FFF100</color>
+    <color name="tipo_veneno">#D29CFB</color>
+    <color name="tipo_fantasma">#BD2DE7</color>
+    <color name="tipo_fada">#FF71CC</color>
+    <color name="tipo_voador">#B1B1B1</color>
+    <color name="tipo_dragao">#7A96C8</color>
+
+</resources>
